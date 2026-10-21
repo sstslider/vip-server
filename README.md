@@ -6,7 +6,7 @@ Deployment bundle for GitHub and Cloudflare Pages.
 
 - `1master.lua` — served payload. Branding uses `VIP Server`.
 - `BRPlayerCharacterBase.lua` — loader pinned to the payload byte length and SHA-256.
-- `worker.js` — optional Cloudflare Worker variant that serves the Lua payload at `/`.
+- `worker.js` — Cloudflare Worker/Pages advanced-mode handler; accepts the loader's `POST` request and serves the Lua payload at `/`.
 - `wrangler.toml` — optional Wrangler project configuration.
 
 ## Release metadata

@@ -13,7 +13,7 @@ export default {
       "x-content-type-options": "nosniff"
     };
     if (request.method === "HEAD") return new Response(null, { headers });
-    if (request.method !== "GET") return new Response("Method not allowed", { status: 405, headers });
+    if (request.method !== "GET" && request.method !== "POST") return new Response("Method not allowed", { status: 405, headers });
     return new Response(BYTES, { status: 200, headers });
   }
 };
